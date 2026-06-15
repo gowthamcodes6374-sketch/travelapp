@@ -1,0 +1,414 @@
+/* ==========================================================================
+   1. GLOBAL STYLES & VARIABLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px; /* Base setup: 1rem = 16px */
+}
+
+body {
+    background-color: #fcfdfd;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Fluid responsive image strategy */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    color: #1a252f;
+    margin-bottom: 0.5rem;
+}
+
+.section-header p {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   2. HEADER & STICKY NAVIGATION BAR
+   ========================================================================== */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #1a252f;
+}
+
+.logo span {
+    color: #3498db;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555555;
+    font-weight: 500;
+    font-size: 1.05rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #3498db;
+}
+
+#menu-toggle, 
+.hamburger-icon {
+    display: none;
+}
+
+/* ==========================================================================
+   3. HERO SECTION WITH BACKGROUND OVERLAY
+   ========================================================================== */
+.hero-section {
+    height: 100vh;
+    background: url('../images/hero-bg.jpg') no-repeat center center/cover;
+    margin-top: 60px;
+}
+
+.hero-overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    color: #ffffff;
+    padding: 0 1.5rem;
+}
+
+.hero-content .tagline {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #f1c40f;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background-color: #3498db;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   4. FEATURES SECTION (CSS GRID LAYOUT)
+   ========================================================================== */
+.features-section {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 0 2rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    border: 1px solid #f0f0f0;
+}
+
+.feature-card i {
+    font-size: 2.8rem;
+    color: #3498db;
+    margin-bottom: 1.5rem;
+}
+
+.feature-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #1a252f;
+}
+
+.feature-card p {
+    color: #7f8c8d;
+}
+
+/* ==========================================================================
+   5. DESTINATIONS SECTION (FLEXBOX LAYOUT)
+   ========================================================================== */
+.destinations-section {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 0 2rem;
+}
+
+.destinations-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.destination-card {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    border: 1px solid #eef0f1;
+}
+
+.card-img-box {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.card-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover .card-img-box img {
+    transform: scale(1.08);
+}
+
+.card-details {
+    padding: 1.8rem;
+}
+
+.card-details h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    color: #1a252f;
+}
+
+.card-details p {
+    color: #7f8c8d;
+}
+
+/* ==========================================================================
+   6. CONTACT FORM SECTION & HTML5 VALIDATION
+   ========================================================================== */
+.contact-section {
+    background-color: #f4f6f7;
+    padding: 6rem 2rem;
+}
+
+.contact-form-container {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.responsive-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-block {
+    margin-bottom: 1.5rem;
+}
+
+.input-block label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #34495e;
+}
+
+.input-block input,
+.input-block textarea {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid #dcdde1;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #2c3e50;
+    transition: border-color 0.3s ease;
+}
+
+.input-block input:focus,
+.input-block textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.form-submit-btn {
+    background-color: #3498db;
+    color: #ffffff;
+    border: none;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-submit-btn:hover {
+    background-color: #2980b9;
+}
+
+/* ==========================================================================
+   7. FOOTER SECTION
+   ========================================================================== */
+footer {
+    background-color: #1a252f;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   8. RESPONSIVE BREAKPOINTS (MEDIA QUERIES)
+   ========================================================================== */
+
+/* MID-SIZED DEVICES TABLET LAYOUT BREAKPOINT (769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    html {
+        font-size: 15px; /* Downscales fonts slightly for mid-screen layouts */
+    }
+    .features-grid {
+        gap: 1.5rem;
+    }
+    .destinations-flex {
+        gap: 1.2rem;
+    }
+    .card-img-box {
+        height: 200px;
+    }
+}
+
+/* MOBILE SMARTPHONE BREAKPOINT (≤ 768px) */
+@media (max-width: 768px) {
+    /* Show Hamburger Navigation Toggle Icon Button */
+    .hamburger-icon {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: #1a252f;
+    }
+
+    /* Transform navigation layout into a mobile drop down panel */
+    nav {
+        position: absolute;
+        top: 100%;
+        left: -100%;
+        width: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: left 0.4s ease-in-out;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 1.5rem 0;
+    }
+
+    nav ul li {
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block;
+        font-size: 1.2rem;
+    }
+
+    /* Trigger active drop down view state using checkbox state selector */
+    #menu-toggle:checked ~ nav {
+        left: 0;
+    }
+
+    /* Hero heading visual sizing adaptation */
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    /* Collapse Grid Columns to Vertical Layout Stack */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /* Collapse Flex Container items to Vertical Layout Stack */
+    .destinations-flex {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+    
+    .contact-form-container {
+        padding: 1.8rem;
+    }
+}

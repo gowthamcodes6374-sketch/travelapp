@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar-container">
+            <a href="#" class="logo">Travel<span>Nav</span></a>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger-icon">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <p class="tagline">Discover Your Next Adventure</p>
+                    <h1>Explore The World With Us</h1>
+                    <a href="#destinations" class="cta-button">Book Your Trip</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <h2>Our Premium Features</h2>
+                <p>We provide the ultimate travel experience with comfort and safety combined.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-globe-americas"></i>
+                    <h3>World Wide Tours</h3>
+                    <p>Explore breathtaking locations across multiple continents with local guidance.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Highly Secured</h3>
+                    <p>Your safety is our priority. Verified bookings and reliable round-the-clock protection.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-wallet"></i>
+                    <h3>Value For Money</h3>
+                    <p>Premium travel planning and luxury stays designed to fit comfortably within budget.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="destinations" class="destinations-section">
+            <div class="section-header">
+                <h2>Popular Destinations</h2>
+                <p>Check out our top rated vacation locations picked out by global travelers.</p>
+            </div>
+            <div class="destinations-flex">
+                <article class="destination-card">
+                    <div class="card-img-box">
+                        <img src="https://www.bing.com/th/id/OIP.pY7LykoNXAtbecPHZeYZwAHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2">
+                    </div>
+                    <div class="card-details">
+                        <h3>Swiss Alps</h3>
+                        <p>Experience the majestic winter snow caps and panoramic cable car valley views.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="card-img-box">
+                        <img src="https://www.bing.com/th/id/OIP.ge42HhCRmshLJZ6nsfnL3AHaDS?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2">
+                    </div>
+                    <div class="card-details">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Relax under pristine clear shorelines, scenic sunsets, and rich cultural temples.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="card-img-box">
+                        <img src="https://www.bing.com/th/id/OIP.HMBOeAvLzjtfomc818JfiAHaFE?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2">
+                    </div>
+                    <div class="card-details">
+                        <h3>Rome, Italy</h3>
+        <section id="contact" class="contact-section">
+                        <p>Walk through deep historical landmarks, open coloseums, and world-renowned food spots.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Have questions? Drop a message to sign up for our seasonal discounts.</p>
+            </div>
+            <div class="contact-form-container">
+                <form action="#" method="POST" class="responsive-form">
+                    <div class="input-block">
+                        <label for="user-name">Name</label>
+                        <input type="text" id="user-name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="input-block">
+                        <label for="user-email">Email</label>
+                        <input type="email" id="user-email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="input-block">
+                        <label for="user-msg">Message</label>
+                        <textarea id="user-msg" name="message" rows="5" placeholder="Write your requirements here..." required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TravelNav App. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
